@@ -294,7 +294,7 @@ if not df_leg.empty and cliente_selecionado:
         gerente_cliente_sugerido = str(df_leg[df_leg["Clientes"] == cliente_selecionado]["Solicitante1"].dropna().iloc[0]).strip()
         
 gerente_cliente_name = st.text_input("Gerente de Implantação na EMPRESA CLIENTE (Solicitante):", value=gerente_cliente_sugerido)
-gerente_crti = "SUELLEN GOMES"
+gerente_crti = "KAMILLE VOITACH"
 
 st.markdown("---")
 st.subheader("Configuração Unificada dos Termos")
@@ -371,7 +371,7 @@ if st.button("Gerar Todos os Termos do Cliente", type="primary", use_container_w
                     
                     doc1 = DocxTemplate(caminho_m1)
                     ctx1 = {
-                        "cliente": cliente_selecionado, "gerente_crti": "SUELLEN GOMES", "gerente_cliente": gerente_cliente_name,
+                        "cliente": cliente_selecionado, "gerente_crti": "KAMILLE VOITACH", "gerente_cliente": gerente_cliente_name,
                         "data_inicio": data_inicio.strftime("%d/%m/%Y"), "data_fim": data_fim.strftime("%d/%m/%Y"), "data_extenso": data_extenso_str,
                         "nomes_homologados": nomes_homologados_str, "datas_homologados": datas_homologados_str, "texto_nao_homologados": texto_nao_homologados_str,
                         " nomes_homologados ": nomes_homologados_str, " datas_homologados ": datas_homologados_str, " texto_nao_homologados ": texto_nao_homologados_str
