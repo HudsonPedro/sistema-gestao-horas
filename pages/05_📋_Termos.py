@@ -309,7 +309,7 @@ if st.button("Gerar Todos os Termos Selecionados", type="primary", use_container
                             "data": data_formatada,
                             "data_homologacao": data_formatada,
                             "gerente_cliente": gerente_cliente_name,
-                            "gerente_crti": "SUELLEN GOMES",
+                            "gerente_crti": "KAMILLE VOITACH",
                             "data_extenso": data_extenso_str
                         }
                         doc.render(contexto)
