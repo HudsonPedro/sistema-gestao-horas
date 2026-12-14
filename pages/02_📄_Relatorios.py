@@ -1,7 +1,4 @@
-# Primeira linha: títulos
-            ws.merge_range(f'A{row}:C{row}', consultor, f_sign)
-            ws.merge_range(f'F{row}:H{row}', solicitante, f_sign)
-            row += 1
+row += 1
             
             # Segunda linha: valores
             ws.merge_range(f'A{row}:C{row}', "CRTI", f_center)
