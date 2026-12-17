@@ -8,7 +8,7 @@ pillow
 requests
 gspread
 google-auth
-docxtpl
+docform
 docxcompose
 psycopg2-binary
 bcrypt
