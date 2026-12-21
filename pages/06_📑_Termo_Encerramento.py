@@ -128,7 +128,7 @@ def enviar_email_termos_logica_p04(string_destinatarios, cliente_nome, data_vira
         <b>Último NFS-e:</b> {campos_fiscal['nfse']}<br>
         <b>Últimos Boletos:</b> {campos_fiscal['boletos']}</p>
         
-        <p>A Sra. Amanda, favor.</p>
+        <p>A Sra. Kamille, favor.</p>
         
         <p style="color: #b0231d; font-weight: bold;">Enviar os anexos: Termo de Homologação e Encerramento de Implantação do CRTI ERP e o Termo de NÃO Homologação de Módulos do CRTI ERP para assinatura institucional com as informações da data de corte atualizada.</p>
         
