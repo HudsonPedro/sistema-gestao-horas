@@ -114,7 +114,7 @@ def enviar_email_homologacao_logica_p04(string_destinatarios, cliente_nome, arqu
     corpo_html = f"""
     <html>
     <body>
-        <p>Prezada Sra. Amanda, espero que se encontre bem.</p>
+        <p>Prezada Sra. Kamille, espero que se encontre bem.</p>
         <p>Segue em anexo o pacote contendo os <b>Termos de Homologação</b> referentes aos módulos do sistema CRTI ERP implantado no cliente <b>{cliente_nome}</b>.</p>
         <p>Os documentos já foram validados e está pronto para análise e assinatura institucional do Sr(a). {gerente_cliente_nome}.</p>
         <br>
