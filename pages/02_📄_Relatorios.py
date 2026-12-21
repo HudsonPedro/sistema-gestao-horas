@@ -177,7 +177,7 @@ def enviar_relatorio_email(arquivos_anexos, servidor_smtp, porta, email_remetent
     msg['To'] = destinatario
     msg['Subject'] = f"{nome_base} - HUDSON VALENTE"
 
-    corpo = f"""Prezada Sra. Amanda, espero que se encontre bem.
+    corpo = f"""Prezada Sra. Kamille, espero que se encontre bem.
 
 Segue em anexo o {nome_base} (em formatos PDF e Excel) para análise e assinatura.
 
