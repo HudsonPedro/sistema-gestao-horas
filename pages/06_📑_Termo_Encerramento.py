@@ -2,7 +2,7 @@
 #Criado em: 16/05/2026
 import streamlit as st
 import pandas as pd
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from datetime import datetime
 import io
 import os
